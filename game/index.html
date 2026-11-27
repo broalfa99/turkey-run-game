@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — Escape Thanksgiving Dinner</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2a1a0e;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    image-rendering: auto;
+    background: #ff9a3d;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+  }
+  p {
+    color: #e8c96a;
+    font-size: 14px;
+    margin: 10px 0 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p>Turkey Run — a turkey escapes Thanksgiving dinner. Space / click to jump, arrows to dodge, Shift to dash.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
